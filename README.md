@@ -8,6 +8,7 @@ This project runs a standalone Postgres 16 instance in Docker to simulate our re
 .
 ├── .gitignore
 ├── README.md
+├── LICENSE
 ├── docker-compose.yml       # Container definition
 ├── setup-host.sh            # DNS helper for Mac/Linux
 ├── windows-setup-host.ps1   # DNS helper for Windows
@@ -27,6 +28,12 @@ This project runs a standalone Postgres 16 instance in Docker to simulate our re
 ## Prerequisites
 - Docker & Docker Compose
 - PostgreSQL Client (optional, for manual connection)
+
+**Windows Users:**
+By default, PowerShell may block the execution of scripts. If you see a permission error, run the following command in PowerShell to allow local scripts to run:
+```powershell
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+```
 
 ## Installation
 
