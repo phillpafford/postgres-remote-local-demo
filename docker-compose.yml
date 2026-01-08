@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:16
+    container_name: local_remote_db
+    environment:
+      POSTGRES_USER: remote_user
+      POSTGRES_HOST_AUTH_METHOD: trust
+      POSTGRES_DB: remote_example
+    ports:
+      - "5433:5432"
+    volumes:
+      - ./init-scripts:/docker-entrypoint-initdb.d
